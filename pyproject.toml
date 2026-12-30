@@ -25,7 +25,7 @@ license-files = [
     "LICENSE",
 ]
 dependencies = [
-    "async_timeout>=3.0.0",
+    "async_timeout>=3.0.0; python_version < '3.11'",
 ]
 
 [project.urls]
