@@ -347,7 +347,7 @@ async def cli(cli_args):
     # pylint: disable=unused-variable
     export_parser = subparsers.add_parser(
         "export",
-        help="Exports complete response collection to slpy[libversion]\_[adapter-firmware]\_[controller-model]\_[equipment-flags].json",
+        help="Exports complete response collection to slpy-[libversion]_[adapter-firmware]_[controller-model]_[equipment-flags].json",
     )  # noqa F841
 
     # Get options

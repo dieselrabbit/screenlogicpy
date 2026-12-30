@@ -471,7 +471,7 @@ Attempts to discover ScreenLogic protocol adapters on the local network via UDP 
 screenlogicpy export
 ```
 
-Exports a response collection saved as a JSON file that can be used for debugging/testing purposes. A response collection includes each controller response with both the original `bytes` data along with a decoded `dict` of that data, and all data merged into a complete `dict` as it would be in the `ScreenLogicGateway`. JSON file is named for "slpy[libversion]\_[adapter-firmware]\_[controller-model]\_[equipment-flags].json".
+Exports a response collection saved as a JSON file that can be used for debugging/testing purposes. A response collection includes each controller response with both the original `bytes` data along with a decoded `dict` of that data, and all data merged into a complete `dict` as it would be in the `ScreenLogicGateway`. JSON file is named for "slpy-[libversion]\_[adapter-firmware]\_[controller-model]\_[equipment-flags].json".
 
 ### `get`
 
